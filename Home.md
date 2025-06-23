@@ -1,1 +1,6 @@
 Welcome to the Glowberry Expansion wiki!
+
+For payers, please refer to the in-game guidebook.
+For addition developers pleases look at this page.
+
+Note this wiki is still in development.
